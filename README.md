@@ -182,33 +182,9 @@ The audio output is connected through the board's audio interface.
 | Button release | Tone stops | Passed |
 | Hardware programming | FPGA programmed successfully | Passed |
 
-## 10. Screenshots
-
-Add actual project screenshots to a `screenshots` folder.
-
-Suggested files:
-
-- `project_overview.png`
-- `design_sources.png`
-- `top_module.png`
-- `tone_generator.png`
-- `xdc_constraints.png`
-- `synthesis_completed.png`
-- `implementation_timing.png`
-- `bitstream_completed.png`
-- `hardware_testing.png`
-
-Example:
-
-```markdown
-![Project Overview](screenshots/project_overview.png)
-
-![Hardware Testing](screenshots/hardware_testing.png)
-```
-
 ## 11. Demonstration Video
 
-Add the link to the actual FPGA Digital Piano demonstration video here.
+https://www.linkedin.com/feed/update/urn:li:activity:7536845093878673408/
 
 ## 12. Conclusion
 
